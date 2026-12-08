@@ -130,3 +130,35 @@ integral do hardware, a precisao do mapeamento ou a
 compatibilidade de todos os ambientes de simulacao.
 
 A validacao experimental supervisionada permanece pendente.
+
+
+## Validacao complementar - 08/12/2026
+
+| Teste | Resultado |
+|---|---|
+| Testes de integridade LIROS | 9/9 aprovados |
+| Validacao estrutural | 0 problemas |
+| Processamento Xacro padrao | Aprovado |
+| Geracao URDF | Aprovada |
+| check_urdf | Aprovado |
+| Links do modelo | 11 |
+| Juntas do modelo | 10 |
+| Gazebo | 11.10.2 |
+| Estrutura XML dos ambientes | 4/4 aprovados |
+| Modelos externos localizados | 2/80 |
+| Modelos externos nao localizados | 78/80 |
+| Testes MOGBE | 1/4 aprovados |
+| Testes LDLiDAR | 3/8 aprovados |
+| Testes Serial | Falhas em investigacao |
+| Validacao experimental | Pendente |
+
+A autorizacao do orientador para divulgacao foi
+confirmada pelo bolsista.
+
+A revisao das licencas de terceiros permanece pendente.
+
+A compilacao foi aprovada anteriormente, mas os
+testes de qualidade ainda apresentam falhas.
+
+A simulacao completa e a validacao fisica nao
+foram comprovadas nesta etapa.

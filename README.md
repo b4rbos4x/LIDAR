@@ -17,7 +17,6 @@
 
 ### Desenvolvimento de Sistema de Mapeamento 2D com Sensor LiDAR e ROS 2 para Robôs Móveis Autônomos
 
-![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E?style=for-the-badge&logo=ros)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-3-A22846?style=for-the-badge&logo=raspberrypi)
 ![Arduino](https://img.shields.io/badge/Arduino-Nano-00979D?style=for-the-badge&logo=arduino)
 ![Status](https://img.shields.io/badge/Status-Experimental-yellow?style=for-the-badge)
