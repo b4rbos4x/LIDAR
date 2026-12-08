@@ -252,3 +252,51 @@ compactado e o arquivo SHA-256 no mesmo diretório e execute:
 sha256sum -c BACKUP_IC_LIROS_2026-12-05.sha256
 ```
 
+## Instalação e reprodução do projeto
+
+### Requisitos
+
+- Ubuntu 22.04 LTS
+- ROS 2 Humble
+- Python 3
+- Colcon
+- Raspberry Pi
+- Arduino Nano
+- Sensor LiDAR LD19
+
+### Instalação do workspace
+
+Com o ROS 2 Humble previamente instalado, execute:
+
+    git clone https://github.com/b4rbos4x/LIDAR.git
+    cd LIDAR
+    bash scripts/instalar_dependencias.sh
+    bash scripts/instalar_workspace.sh
+    bash scripts/configurar_ambiente.sh
+
+Após entrar novamente na sessão do Ubuntu:
+
+    bash scripts/verificar_instalacao.sh
+
+### Recursos técnicos
+
+| Componente | Localização |
+|---|---|
+| Pacote ROS 2 | [Código-fonte](src/mogbe-main/) |
+| Firmware Arduino | [Firmware](firmware/) |
+| Configurações SLAM | [Configurações](config/) |
+| Scripts | [Scripts](scripts/) |
+| Dependências | [Dependências](dependencies/) |
+| Créditos | [Licenciamento](docs/CREDITOS.md) |
+| Documentação | [Scripts README](scripts/README.md) |
+
+### Limitações
+
+Os modelos de simulação, recursos visuais e mapas internos
+permanecem preservados no backup original.
+
+A instalação automatizada ainda necessita de validação
+em Ubuntu 22.04 com ROS 2 Humble.
+
+As dependências externas ainda não possuem versões
+fixadas por commit.

@@ -47,3 +47,11 @@ secrets.yaml
 *.zip
 *.tar.gz
 *.rar
+
+# Recursos aguardando revisao de licenciamento
+/src/mogbe-main/models/
+/src/mogbe-main/meshes/
+/src/mogbe-main/img/
+
+# Mapas de ambientes reais aguardando autorizacao
+/src/mogbe-main/maps/
