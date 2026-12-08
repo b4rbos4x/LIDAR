@@ -2,6 +2,16 @@
 
 # LIROS | LiDAR & ROS 2
 
+
+![ROS 2](https://img.shields.io/badge/ROS_2-Humble-blue)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04-orange)
+![LiDAR](https://img.shields.io/badge/LiDAR-LD19-teal)
+![Arduino](https://img.shields.io/badge/Arduino-Nano-00979D)
+![IFSP](https://img.shields.io/badge/IFSP-2026-green)
+![Validation](https://github.com/b4rbos4x/LIDAR/actions/workflows/validation.yml/badge.svg)
+![Release](https://img.shields.io/github/v/release/b4rbos4x/LIDAR?include_prereleases)
+
+
 ### Desenvolvimento de Sistema de Mapeamento 2D com Sensor LiDAR e ROS 2 para Robôs Móveis Autônomos
 
 ![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E?style=for-the-badge&logo=ros)
@@ -318,3 +328,19 @@ fixadas por commit.
 
 Os procedimentos documentados devem ser validados
 no ambiente experimental antes da utilização definitiva.
+
+
+## Manutenção e continuidade
+
+| Documento | Finalidade |
+|---|---|
+| [CHANGELOG](CHANGELOG.md) | Histórico das versões |
+| [CONTRIBUTING](CONTRIBUTING.md) | Orientações para contribuições |
+| [ROADMAP](ROADMAP.md) | Planejamento e trabalhos futuros |
+| [Validação técnica](docs/VALIDACAO.md) | Registro dos testes |
+| [Arquitetura](docs/ARQUITETURA.md) | Estrutura do sistema |
+| [Continuidade](docs/CONTINUIDADE.md) | Orientações aos próximos bolsistas |
+| [Troubleshooting](docs/TROUBLESHOOTING.md) | Diagnóstico de problemas |
+| [Tutoriais](tutorials/README.md) | Guias de instalação e operação |
+| [Dependências](dependencies/README.md) | Inventário e versionamento |
+
