@@ -10,12 +10,7 @@
     <link name="LD19_frame">
         <visual>
             <geometry>
-                <xacro:if value="$(arg sim_mode)">
-                    <mesh filename="file://$(find mogbe)/meshes/LD19-v1.obj" scale="0.001 0.001 0.001"/>
-                </xacro:if>
-                <xacro:unless value="$(arg sim_mode)">
-                    <mesh filename="package://mogbe/meshes/LD19-v1.obj" scale="0.001 0.001 0.001"/>
-                </xacro:unless>
+                <cylinder radius="0.05" length="0.04"/>
             </geometry>
         </visual>
         <collision>

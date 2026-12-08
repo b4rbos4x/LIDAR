@@ -35,14 +35,15 @@ cp -a "$REPO/src/mogbe-main" "$WS/src/"
 
 echo "Obtendo dependencias externas..."
 
-git clone https://github.com/gsarenas/serial.git \
-    "$WS/src/serial"
+while read -r name url commit; do
+    [[ -z "$name" || "$name" == \#* ]] && continue
 
-git clone https://github.com/gsarenas/diffdrive_arduino.git \
-    "$WS/src/diffdrive_arduino"
+    echo "Instalando $name na revisao $commit"
 
-git clone https://github.com/gsarenas/ldlidar_stl_ros2.git \
-    "$WS/src/ldlidar_stl_ros2"
+    git clone "$url" "$WS/src/$name"
+    git -C "$WS/src/$name" checkout --detach "$commit"
+
+done < "$REPO/dependencies/repos.lock"
 
 cd "$WS"
 

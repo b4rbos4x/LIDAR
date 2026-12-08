@@ -10,12 +10,7 @@
     <link name="pi_frame">
         <visual>
             <geometry>
-                <xacro:if value="$(arg sim_mode)">
-                    <mesh filename="file://$(find mogbe)/meshes/RasPi-Camera-v1.obj" scale="0.001 0.001 0.001"/>
-                </xacro:if>
-                <xacro:unless value="$(arg sim_mode)">
-                    <mesh filename="package://mogbe/meshes/RasPi-Camera-v1.obj" scale="0.001 0.001 0.001"/>
-                </xacro:unless>
+                <box size="0.085 0.056 0.025"/>
             </geometry>
         </visual>
     </link>

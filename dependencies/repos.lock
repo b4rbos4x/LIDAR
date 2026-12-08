@@ -1,0 +1,7 @@
+# Dependencias externas LIROS
+# Revisoes consultadas para validacao futura.
+# Nao representam necessariamente as versoes originais da IC.
+
+serial https://github.com/gsarenas/serial.git 2121a37eaa1aff8ca62badc0ac8f43b87169d706
+diffdrive_arduino https://github.com/gsarenas/diffdrive_arduino.git 3883c00479e2eeaa844ad8ae14fe147ee742ea7d
+ldlidar_stl_ros2 https://github.com/gsarenas/ldlidar_stl_ros2.git 7d7566386fd3018530becd41ab5d1454bb7d5c79

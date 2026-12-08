@@ -10,7 +10,7 @@
 #
 # Uso:
 #   ./testar_odometria.sh
-#   ./testar_odometria.sh 192.168.1.188
+#   ./testar_odometria.sh raspberrypi.local
 # ============================================================
 
 set -u
