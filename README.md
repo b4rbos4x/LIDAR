@@ -3,10 +3,7 @@
 # LIROS | LiDAR & ROS 2
 
 
-![ROS 2](https://img.shields.io/badge/ROS_2-Humble-blue)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04-orange)
 ![LiDAR](https://img.shields.io/badge/LiDAR-LD19-teal)
-![Arduino](https://img.shields.io/badge/Arduino-Nano-00979D)
 ![IFSP](https://img.shields.io/badge/IFSP-2026-green)
 ![Validation](https://github.com/b4rbos4x/LIDAR/actions/workflows/validation.yml/badge.svg)
 ![Release](https://img.shields.io/github/v/release/b4rbos4x/LIDAR?include_prereleases)
@@ -161,7 +158,7 @@ flowchart TD
 - [x] Validação experimental inicial
 - [x] Relatório científico
 - [x] Artigo científico
-- [ ] Publicação dos códigos neste repositório
+- [x] Publicação dos códigos neste repositório
 - [ ] Aprimoramento da odometria
 - [ ] Aprimoramento da alimentação elétrica
 - [ ] Implementação do Nav2
@@ -308,8 +305,8 @@ permanecem preservados no backup original.
 A instalação automatizada ainda necessita de validação
 em Ubuntu 22.04 com ROS 2 Humble.
 
-As dependências externas ainda não possuem versões
-fixadas por commit.
+As revisões das dependências externas estão registradas
+em dependencies/repos.lock e ainda requerem validação funcional.
 
 ## Central de documentação técnica
 
