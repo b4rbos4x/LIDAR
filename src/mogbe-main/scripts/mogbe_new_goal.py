@@ -29,14 +29,14 @@ def main():
     navigator = BasicNavigator()
 
     # Set our demo's initial pose
-    #initial_pose = PoseStamped()
-    #initial_pose.header.frame_id = 'map'
-    #initial_pose.header.stamp = navigator.get_clock().now().to_msg()
-    #initial_pose.pose.position.x = 0.0
-    #initial_pose.pose.position.y = 0.0
-    #initial_pose.pose.orientation.z = 1.0
-    #initial_pose.pose.orientation.w = 0.0
-    #navigator.setInitialPose(initial_pose)
+    # initial_pose = PoseStamped()
+    # initial_pose.header.frame_id = 'map'
+    # initial_pose.header.stamp = navigator.get_clock().now().to_msg()
+    # initial_pose.pose.position.x = 0.0
+    # initial_pose.pose.position.y = 0.0
+    # initial_pose.pose.orientation.z = 1.0
+    # initial_pose.pose.orientation.w = 0.0
+    # navigator.setInitialPose(initial_pose)
 
     # Activate navigation, if not autostarted. This should be called after setInitialPose()
     # or this will initialize at the origin of the map and update the costmap with bogus readings.
@@ -44,7 +44,7 @@ def main():
     # navigator.lifecycleStartup()
 
     # Wait for navigation to fully activate, since autostarting nav2
-    #navigator.waitUntilNav2Active()
+    # navigator.waitUntilNav2Active()
 
     # If desired, you can change or load the map as well
     # navigator.changeMap('/path/to/map.yaml')
@@ -79,19 +79,16 @@ def main():
         i = i + 1
         feedback = navigator.getFeedback()
         if feedback and i % 5 == 0:
-            print('Distance remaining: {}'.format(
-                feedback.distance_remaining
-                )
-            )
+            print('Distance remaining: {}'.format(feedback.distance_remaining))
 
             # Some navigation timeout to demo cancellation
             if Duration.from_msg(feedback.navigation_time) > Duration(seconds=600.0):
                 navigator.cancelTask()
 
             # Some navigation request change to demo preemption
-            #if Duration.from_msg(feedback.navigation_time) > Duration(seconds=18.0):
-                #goal_pose.pose.position.x = -3.0
-                #navigator.goToPose(goal_pose)
+            # if Duration.from_msg(feedback.navigation_time) > Duration(seconds=18.0):
+            # goal_pose.pose.position.x = -3.0
+            # navigator.goToPose(goal_pose)
 
     # Do something depending on the return code
     result = navigator.getResult()
@@ -104,7 +101,7 @@ def main():
     else:
         print('Goal has an invalid return status!')
 
-    #navigator.lifecycleShutdown()
+    # navigator.lifecycleShutdown()
 
     exit(0)
 

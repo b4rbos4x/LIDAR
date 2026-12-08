@@ -24,7 +24,7 @@
 
 - [ ] Validacao da instalacao automatizada
 - [ ] Validacao das dependencias externas
-- [ ] Validacao da compilacao
+- [x] Validacao da compilacao
 - [ ] Validacao funcional supervisionada
 - [ ] Publicacao da versao estavel
 
