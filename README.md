@@ -1,2 +1,201 @@
-# LIDAR
-Bolsa de Iniciação Científica: Desenvolver e validar um sistema de mapeamento 2D utilizando sensor LiDAR e o framework ROS2, a ser implementado em um robô móvel autônomo, visando consolidar a base técnica e científica de uma nova linha de pesquisa em robótica e navegação autônoma no campus
+<div align="center">
+
+# LIROS | LiDAR & ROS 2
+
+### Desenvolvimento de Sistema de Mapeamento 2D com Sensor LiDAR e ROS 2 para Robôs Móveis Autônomos
+
+![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E?style=for-the-badge&logo=ros)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04-E95420?style=for-the-badge&logo=ubuntu)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-3-A22846?style=for-the-badge&logo=raspberrypi)
+![Arduino](https://img.shields.io/badge/Arduino-Nano-00979D?style=for-the-badge&logo=arduino)
+![Status](https://img.shields.io/badge/Status-Experimental-yellow?style=for-the-badge)
+
+**Instituto Federal de São Paulo — Campus Cubatão**
+
+**Iniciação Científica | 2026**
+
+</div>
+
+---
+
+## Sobre o projeto
+
+O projeto LIROS consiste no desenvolvimento e na validação
+de uma plataforma experimental de robótica móvel para
+mapeamento bidimensional de ambientes internos, utilizando
+um sensor LiDAR integrado ao framework ROS 2.
+
+A pesquisa busca consolidar uma infraestrutura técnica
+e científica para futuros trabalhos em robótica móvel,
+sistemas embarcados e navegação autônoma.
+
+## Informações acadêmicas
+
+| Informação | Descrição |
+|---|---|
+| Instituição | IFSP — Campus Cubatão |
+| Curso | Engenharia de Controle e Automação |
+| Pesquisador | Gustavo dos Santos Barbosa |
+| Orientador | Anderson Alves de Oliveira |
+| Modalidade | Iniciação Científica |
+| Período | 01/03/2026 a 30/11/2026 |
+
+## Objetivos
+
+- Integração do sensor LiDAR LD19 ao ROS 2.
+- Desenvolvimento de um sistema de mapeamento 2D.
+- Comunicação distribuída entre sistemas embarcados.
+- Implementação do SLAM Toolbox.
+- Visualização de mapas em tempo real pelo RViz2.
+- Validação experimental em ambientes internos.
+- Documentação para futuros pesquisadores.
+- Preparação da infraestrutura para integração com Nav2.
+
+## Hardware
+
+| Componente | Especificação |
+|---|---|
+| Processamento embarcado | Raspberry Pi 3 |
+| Microcontrolador | Arduino Nano |
+| Sensor | LiDAR LD19 |
+| Alcance | Até 12 metros |
+| Frequência de varredura | Aproximadamente 10 Hz |
+| Plataforma | Robô de tração diferencial |
+| Atuadores | Motores CC com encoders |
+| Comunicação | Wi-Fi e USB Serial |
+
+## Arquitetura do sistema
+
+```mermaid
+flowchart TD
+    L[LiDAR LD19] --> R[Raspberry Pi 3]
+    A[Arduino Nano] <--> R
+    A <--> M[Motores e Encoders]
+    R <-->|Wi-Fi / DDS| P[Computador de Apoio]
+    P --> S[SLAM Toolbox]
+    S --> V[RViz2]
+    S --> O[Mapa de Ocupação 2D]
+```
+
+## Tecnologias utilizadas
+
+- ROS 2 Humble Hawksbill
+- Ubuntu 22.04 LTS
+- SLAM Toolbox
+- RViz2
+- ros2_control
+- TF2
+- Python
+- C++
+- Arduino
+- Windows / WSL2
+- Git e GitHub
+
+## Estrutura do repositório
+
+| Diretório | Descrição |
+|---|---|
+| config/ | Configurações do sistema |
+| docs/ | Documentação científica |
+| firmware/ | Firmware do Arduino |
+| images/ | Fotografias e diagramas |
+| launch/ | Arquivos de inicialização |
+| maps/ | Mapas de ocupação |
+| results/ | Resultados experimentais |
+| scripts/ | Scripts auxiliares |
+| src/ | Pacotes ROS 2 |
+| tutorials/ | Tutoriais de instalação e utilização |
+
+## Principais tópicos ROS 2
+
+| Tópico | Descrição |
+|---|---|
+| /scan | Dados do sensor LiDAR |
+| /map | Mapa de ocupação |
+| /map_updates | Atualizações do mapa |
+| /diff_cont/odom | Odometria |
+| /tf | Transformadas dinâmicas |
+| /tf_static | Transformadas estáticas |
+| /pose | Estimativa de posição |
+| /joint_states | Estado das articulações |
+
+## Resultados experimentais
+
+- Integração do LiDAR ao ecossistema ROS 2.
+- Comunicação entre Raspberry Pi e computador remoto.
+- Aquisição de dados com frequência próxima de 10 Hz.
+- Geração de mapas de ocupação bidimensionais.
+- Visualização em tempo real utilizando RViz2.
+- Mapeamento parcial do ambiente interno do campus.
+- Consolidação de uma plataforma experimental de pesquisa.
+
+## Desafios técnicos
+
+- Conflitos de comunicação serial.
+- Sincronização temporal entre dispositivos.
+- Atrasos nas transformadas TF.
+- Limitações computacionais da Raspberry Pi 3.
+- Interferências eletromagnéticas.
+- Instabilidade da alimentação elétrica.
+- Calibração da odometria.
+- Renderização gráfica no WSL2.
+
+## Roadmap
+
+- [x] Integração do sensor LiDAR
+- [x] Configuração do ROS 2
+- [x] Comunicação distribuída
+- [x] Implementação do SLAM Toolbox
+- [x] Visualização pelo RViz2
+- [x] Geração de mapas 2D
+- [x] Validação experimental inicial
+- [x] Relatório científico
+- [x] Artigo científico
+- [ ] Publicação dos códigos neste repositório
+- [ ] Aprimoramento da odometria
+- [ ] Aprimoramento da alimentação elétrica
+- [ ] Implementação do Nav2
+- [ ] Navegação totalmente autônoma
+
+## Produção científica
+
+Trabalho desenvolvido no Programa de Iniciação
+Científica do IFSP em 2026 e submetido ao
+17º Congresso de Inovação, Ciência e Tecnologia
+do IFSP (CONICT).
+
+## Referências
+
+- [ROS 2 Humble](https://docs.ros.org/en/humble/)
+- [SLAM Toolbox](https://github.com/SteveMacenski/slam_toolbox)
+- [Navigation2](https://navigation.ros.org/)
+- [ros2_control](https://control.ros.org/)
+- [Raspberry Pi](https://www.raspberrypi.com/)
+- [Arduino](https://www.arduino.cc/)
+
+## Autoria
+
+**Gustavo dos Santos Barbosa**
+
+Engenharia de Controle e Automação — IFSP
+
+[Perfil no GitHub](https://github.com/b4rbos4x)
+
+## Orientação
+
+Prof. Anderson Alves de Oliveira
+
+## Licenciamento
+
+Licenciamento sujeito às permissões dos autores,
+da instituição e dos componentes de terceiros.
+
+---
+
+<div align="center">
+
+**LIROS — Robótica, Mapeamento e Inovação**
+
+IFSP Campus Cubatão | 2026
+
+</div>
