@@ -199,3 +199,56 @@ da instituição e dos componentes de terceiros.
 IFSP Campus Cubatão | 2026
 
 </div>
+
+## Acervo digital da Iniciação Científica
+
+Os materiais complementares do projeto LIROS estão
+disponíveis no Google Drive da pesquisa.
+
+[![Google Drive](https://img.shields.io/badge/Google_Drive-Acessar_Acervo-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/u/0/folders/1-k0-AekfvJx1-rnLyAKYzY1vChZfKGRX)
+
+O acervo complementa a documentação técnica e científica
+disponibilizada neste repositório, auxiliando na continuidade
+das pesquisas em robótica móvel no IFSP Campus Cubatão.
+
+O acesso aos arquivos está sujeito às permissões do Google Drive.
+
+## Documentação técnica e científica
+
+| Documento | Acesso |
+|---|---|
+| Relatório final de Iniciação Científica | [PDF](docs/relatorio-final.pdf) |
+| Guia de Funcionamento do LIROS | [Manual operacional](tutorials/Guia%20de%20Funcionamento%20do%20Lidar.docx) |
+| Materiais complementares | [Google Drive](https://drive.google.com/drive/u/0/folders/1-k0-AekfvJx1-rnLyAKYzY1vChZfKGRX) |
+
+### Manual operacional
+
+O guia contempla:
+
+- Conexão remota via SSH.
+- Inicialização da Raspberry Pi.
+- Comunicação com o Arduino.
+- Integração do LiDAR LD19.
+- Odometria diferencial.
+- Controle remoto por teclado.
+- Mapeamento com SLAM Toolbox.
+- Configuração do RViz2.
+- Script de inicialização automatizada.
+
+## Backup e preservação do projeto
+
+O backup foi preparado para facilitar a continuidade
+da pesquisa por futuros bolsistas e pesquisadores.
+
+- Data: 05/12/2026.
+- Arquivo: BACKUP_IC_LIROS_2026-12-05.tar.gz
+- Algoritmo de verificação: SHA-256.
+- [Arquivo de verificação de integridade](backup/BACKUP_IC_LIROS_2026-12-05.sha256)
+
+Para verificar a integridade do backup, coloque o arquivo
+compactado e o arquivo SHA-256 no mesmo diretório e execute:
+
+```bash
+sha256sum -c BACKUP_IC_LIROS_2026-12-05.sha256
+```
+
