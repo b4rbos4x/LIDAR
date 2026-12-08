@@ -300,3 +300,21 @@ em Ubuntu 22.04 com ROS 2 Humble.
 
 As dependências externas ainda não possuem versões
 fixadas por commit.
+
+## Central de documentação técnica
+
+| Documento | Acesso |
+|---|---|
+| Tutoriais completos | [Tutoriais](tutorials/README.md) |
+| Instalação no PC | [Tutorial 01](tutorials/01-INSTALACAO-PC.md) |
+| Raspberry Pi | [Tutorial 02](tutorials/02-INSTALACAO-RASPBERRY.md) |
+| LiDAR LD19 | [Tutorial 03](tutorials/03-CONFIGURACAO-LIDAR.md) |
+| Arduino | [Tutorial 04](tutorials/04-CONFIGURACAO-ARDUINO.md) |
+| SLAM Toolbox | [Tutorial 05](tutorials/05-MAPEAMENTO-SLAM.md) |
+| Salvamento de mapas | [Tutorial 06](tutorials/06-SALVAR-MAPAS.md) |
+| Arquitetura | [Arquitetura](docs/ARQUITETURA.md) |
+| Solução de problemas | [Troubleshooting](docs/TROUBLESHOOTING.md) |
+| Continuidade da IC | [Continuidade](docs/CONTINUIDADE.md) |
+
+Os procedimentos documentados devem ser validados
+no ambiente experimental antes da utilização definitiva.
