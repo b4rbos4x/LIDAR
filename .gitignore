@@ -1,0 +1,49 @@
+# ROS 2
+build/
+install/
+log/
+.ros/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# C/C++
+*.o
+*.so
+*.a
+
+# Arduino
+*.hex
+*.elf
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporarios
+*.tmp
+*.bak
+*.swp
+*.log
+
+# Credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.yaml
+
+# Arquivos compactados
+*.zip
+*.tar.gz
+*.rar
