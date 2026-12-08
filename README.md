@@ -98,20 +98,45 @@ flowchart TD
 - Windows / WSL2
 - Git e GitHub
 
-## Estrutura do repositório
+## Estrutura e organização do projeto LIROS
+
+O repositório está organizado para facilitar a instalação,
+manutenção, reprodução e continuidade da pesquisa.
 
 | Diretório | Descrição |
 |---|---|
-| config/ | Configurações do sistema |
-| docs/ | Documentação científica |
-| firmware/ | Firmware do Arduino |
-| images/ | Fotografias e diagramas |
-| launch/ | Arquivos de inicialização |
-| maps/ | Mapas de ocupação |
-| results/ | Resultados experimentais |
-| scripts/ | Scripts auxiliares |
-| src/ | Pacotes ROS 2 |
-| tutorials/ | Tutoriais de instalação e utilização |
+| [`.github/`](.github/) | Automação e validação contínua |
+| [`backup/`](backup/) | Verificação de integridade do backup |
+| [`config/`](config/) | Configurações do sistema e SLAM Toolbox |
+| [`dependencies/`](dependencies/) | Inventário e versionamento das dependências |
+| [`docs/`](docs/) | Documentação técnica e científica |
+| [`firmware/`](firmware/) | Firmware do Arduino |
+| [`images/`](images/) | Diretório reservado para fotografias e diagramas |
+| [`launch/`](launch/) | Diretório reservado para inicialização |
+| [`maps/`](maps/) | Mapas de ocupação experimentais |
+| [`results/`](results/) | Diretório reservado para resultados experimentais |
+| [`scripts/`](scripts/) | Scripts de instalação, configuração e diagnóstico |
+| [`src/`](src/) | Código-fonte do projeto LIROS |
+| [`tutorials/`](tutorials/) | Tutoriais de instalação e utilização |
+
+### Arquivos principais
+
+| Arquivo | Finalidade |
+|---|---|
+| [`README.md`](README.md) | Apresentação geral do projeto |
+| [`CHANGELOG.md`](CHANGELOG.md) | Histórico de versões |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Orientações para contribuições |
+| [`ROADMAP.md`](ROADMAP.md) | Planejamento e trabalhos futuros |
+| [`.gitignore`](.gitignore) | Controle dos arquivos versionados |
+
+### Pacote ROS 2
+
+O código-fonte principal está localizado em
+[`src/mogbe-main/`](src/mogbe-main/).
+
+Os arquivos de inicialização ROS 2 estão disponíveis em
+[`src/mogbe-main/launch/`](src/mogbe-main/launch/).
+
 
 ## Principais tópicos ROS 2
 
