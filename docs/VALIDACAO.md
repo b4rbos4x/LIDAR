@@ -81,3 +81,52 @@ de compilacao e funcionamento no hardware real.
 
 A verificacao XML e Xacro foi estrutural.
 O processamento completo do modelo ainda requer testes.
+
+
+## Validacao computacional - 08/12/2026
+
+Commit validado: `69eacd0`
+
+### Ambiente
+
+- Ubuntu 22.04.5 LTS
+- ROS 2 Humble
+- Arquitetura x86_64
+- Ambiente isolado Docker
+- Imagem: liros:humble
+
+### Resultados
+
+| Teste | Resultado |
+|---|---|
+| Instalacao das dependencias | Aprovado |
+| Resolucao das dependencias ROS 2 | Aprovado |
+| Compilacao serial | Aprovado |
+| Compilacao ldlidar_stl_ros2 | Aprovado |
+| Compilacao mogbe | Aprovado |
+| Compilacao diffdrive_arduino | Aprovado |
+| Criacao da imagem Docker | Aprovado |
+| Execucao do conteiner | Aprovado |
+| Identificacao dos pacotes ROS 2 | Aprovado |
+| GitHub Actions estrutural | Aprovado |
+| GitHub Actions compilacao | Aprovado |
+
+### Indicadores
+
+- Pacotes compilados: 4 de 4
+- Erros de compilacao: 0
+- Tempo de compilacao local: 37,4 segundos
+- Tempo do job GitHub Actions: 4 minutos e 17 segundos
+
+### Evidencias
+
+- [Validacao estrutural](https://github.com/b4rbos4x/LIDAR/actions/runs/48101700630)
+- [Compilacao ROS 2 Humble](https://github.com/b4rbos4x/LIDAR/actions/runs/48101700401)
+
+### Limitacoes
+
+A validacao computacional nao comprova o funcionamento
+integral do hardware, a precisao do mapeamento ou a
+compatibilidade de todos os ambientes de simulacao.
+
+A validacao experimental supervisionada permanece pendente.

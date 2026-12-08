@@ -2,17 +2,22 @@
 
 # LIROS | LiDAR & ROS 2
 
+[![Repository Validation](https://github.com/b4rbos4x/LIDAR/actions/workflows/validation.yml/badge.svg)](https://github.com/b4rbos4x/LIDAR/actions/workflows/validation.yml)
+[![ROS 2 Build](https://github.com/b4rbos4x/LIDAR/actions/workflows/ros2-build.yml/badge.svg)](https://github.com/b4rbos4x/LIDAR/actions/workflows/ros2-build.yml)
+![ROS 2](https://img.shields.io/badge/ROS%202-Humble-blue)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04-orange)
+![Docker](https://img.shields.io/badge/Docker-Supported-2496ED)
+
+
 
 ![LiDAR](https://img.shields.io/badge/LiDAR-LD19-teal)
 ![IFSP](https://img.shields.io/badge/IFSP-2026-green)
-![Validation](https://github.com/b4rbos4x/LIDAR/actions/workflows/validation.yml/badge.svg)
 ![Release](https://img.shields.io/github/v/release/b4rbos4x/LIDAR?include_prereleases)
 
 
 ### Desenvolvimento de Sistema de Mapeamento 2D com Sensor LiDAR e ROS 2 para Robôs Móveis Autônomos
 
 ![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E?style=for-the-badge&logo=ros)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04-E95420?style=for-the-badge&logo=ubuntu)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-3-A22846?style=for-the-badge&logo=raspberrypi)
 ![Arduino](https://img.shields.io/badge/Arduino-Nano-00979D?style=for-the-badge&logo=arduino)
 ![Status](https://img.shields.io/badge/Status-Experimental-yellow?style=for-the-badge)
@@ -383,7 +388,6 @@ no ambiente experimental antes da utilização definitiva.
 | [Pull Requests](https://github.com/b4rbos4x/LIDAR/pulls) | Contribuicoes |
 | [Validacao tecnica](docs/VALIDACAO.md) | Registro dos testes |
 
-![ROS 2 Build](https://github.com/b4rbos4x/LIDAR/actions/workflows/ros2-build.yml/badge.svg)
 
 A compilacao automatizada nao substitui a validacao
 experimental supervisionada no hardware real.
