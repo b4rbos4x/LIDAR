@@ -1,0 +1,44 @@
+name: LIROS ROS 2 Humble Build
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'scripts/**'
+      - 'dependencies/**'
+      - 'docker/**'
+      - '.dockerignore'
+      - '.github/workflows/ros2-build.yml'
+
+  pull_request:
+    branches: [main]
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build ROS 2 Humble environment
+        run: |
+          docker build \
+            --progress=plain \
+            -f docker/Dockerfile \
+            -t liros:humble .
+
+      - name: Verify MOGBE package
+        run: |
+          docker run --rm liros:humble bash -c '
+            source /opt/ros/humble/setup.bash &&
+            source /root/mogbe_ws/install/setup.bash &&
+            ros2 pkg prefix mogbe
+          '

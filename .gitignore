@@ -55,3 +55,24 @@ secrets.yaml
 
 # Mapas de ambientes reais aguardando autorizacao
 /src/mogbe-main/maps/
+
+
+# Local credentials and sensitive files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Local build and test artifacts
+*.log
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage

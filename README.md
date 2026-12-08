@@ -110,6 +110,7 @@ manutenção, reprodução e continuidade da pesquisa.
 | [`config/`](config/) | Configurações do sistema e SLAM Toolbox |
 | [`dependencies/`](dependencies/) | Inventário e versionamento das dependências |
 | [`docs/`](docs/) | Documentação técnica e científica |
+| [`docker/`](docker/) | Ambiente isolado ROS 2 Humble |
 | [`firmware/`](firmware/) | Firmware do Arduino |
 | [`images/`](images/) | Diretório reservado para fotografias e diagramas |
 | [`launch/`](launch/) | Diretório reservado para inicialização |
@@ -366,3 +367,23 @@ no ambiente experimental antes da utilização definitiva.
 | [Tutoriais](tutorials/README.md) | Guias de instalação e operação |
 | [Dependências](dependencies/README.md) | Inventário e versionamento |
 
+
+## Qualidade, seguranca e reprodutibilidade
+
+| Recurso | Descricao |
+|---|---|
+| [Docker](docker/Dockerfile) | Ambiente ROS 2 Humble |
+| [Compilacao automatizada](.github/workflows/ros2-build.yml) | Validacao de compilacao |
+| [Validacao estrutural](.github/workflows/validation.yml) | Verificacao dos arquivos |
+| [Seguranca](SECURITY.md) | Politica de seguranca |
+| [Licenciamento](docs/LICENCIAMENTO.md) | Direitos e licencas |
+| [Simulacao](docs/SIMULACAO.md) | Recursos e limitacoes |
+| [Modelos externos](dependencies/gazebo_models.txt) | Inventario de modelos |
+| [Issues](https://github.com/b4rbos4x/LIDAR/issues) | Problemas e melhorias |
+| [Pull Requests](https://github.com/b4rbos4x/LIDAR/pulls) | Contribuicoes |
+| [Validacao tecnica](docs/VALIDACAO.md) | Registro dos testes |
+
+![ROS 2 Build](https://github.com/b4rbos4x/LIDAR/actions/workflows/ros2-build.yml/badge.svg)
+
+A compilacao automatizada nao substitui a validacao
+experimental supervisionada no hardware real.
